@@ -19,7 +19,10 @@ def monthString(monthNum):
      ### this is the only section    ###
      ### you change in this program. ###
      ###################################
-
+     months = ["", "January", "February", "March", "April", "May", "June", 
+              "July", "August", "September", "October", "November", "December"]
+     monthString = months[monthNum]
+     
      return(monthString)
 
 
