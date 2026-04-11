@@ -12,7 +12,9 @@ def average(region):
      Returns the average red, green, and blue values across the region.
      """
      
-     red, green, blue = 0,0,0  #<-- placeholder, can remove once defined.
+     red = np.mean(region[:, :, 0])
+     green = np.mean(region[:, :, 1])
+     blue = np.mean(region[:, :, 2])
 
      ###################################
      ### FILL IN YOUR CODE HERE      ###
@@ -30,13 +32,10 @@ def setRegion(region, r,g,b):
      Sets the region so that all points have
      red values of r, green values of g, and blue values of b.
      """
-     
-     ###################################
-     ### FILL IN YOUR CODE HERE      ###
-     ### Other than your name above, ###
-     ### this is the only section    ###
-     ### you change in this program. ###
-     ###################################
+
+     region[:, :, 0] = r
+     region[:, :, 1] = g
+     region[:, :, 2] = b
 
 
 
