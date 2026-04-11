@@ -3,6 +3,10 @@
 #A template for a program that computes LIRR transit fares.
 #Modified by:  ADD YOUR NAME HERE
 
+
+z = int(input('Enter number of zones: '))
+t = input('Enter the ticket type (peak/off-peak): ').lower()
+
 def computeFare(zone, ticketType):
      """
      Takes as two parameters: the zone and the ticket type.
@@ -20,6 +24,32 @@ def computeFare(zone, ticketType):
      """
      
      fare = 0
+     if zone == 1:
+                if ticketType == "peak":
+                    fare = 8.75
+                else:
+                    fare = 6.25
+            
+        elif zone == 2 or zone == 3:
+                if ticketType == "peak":
+                    fare = 10.25
+                else:
+                    fare = 7.50
+            
+        elif zone == 4:
+                if ticketType == "peak":
+                    fare = 12.00
+                else:
+                    fare = 8.75
+            
+        elif zone >= 5 and zone <= 7:
+                if ticketType == "peak":
+                    fare = 13.50
+                else:
+                    fare = 9.75
+            
+        else:
+                fare = -1
      
      ###################################
      ### FILL IN YOUR CODE HERE      ###
