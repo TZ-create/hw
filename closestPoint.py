@@ -1,7 +1,7 @@
 #CSci 127 Teaching Staff
 #October 2017
 #A template for a program that finds & marks closest point.
-#Modified by:  ADD YOUR NAME HERE
+#Modified by: Tuhfa Zannat
 
 import folium
 import pandas as pd
@@ -13,9 +13,9 @@ def getData():
      Asks the user for the name of the CSV and
      Returns a dataframe of the contents.
      """
+     filemess = input("Enter CSV file name: ")
+     df = pd.read._csv(filemess)
      
-     df = None #<-- placeholder, can remove once defined.
-
      ###################################
      ### FILL IN YOUR CODE HERE      ###
      ###################################
@@ -29,7 +29,8 @@ def getColumnNames():
      Returns those values as a tuple.
      """
 
-     latName, lonName = "", "" #<-- placeholder, can remove once defined.
+     latName = input("Enter column name for latitude: ")
+     lonName = input("Enter column name for longitude: ")
 
      ###################################
      ### FILL IN YOUR CODE HERE      ###
@@ -45,7 +46,9 @@ def getLocale():
 
      """
 
-     lat, lon = 0.0,0.0      #<-- placeholder, can remove once defined.
+     lat = float(input("Enter current latitude: "))
+     lon = float(input("Enter current longitude: "))
+     
 
      ###################################
      ### FILL IN YOUR CODE HERE      ###
@@ -58,7 +61,7 @@ def computeDist(x1,y1,x2,y2):
      Computes the squared distance between two points (x1,y1) and (x2,y2) and
      Returns (x1-x2)^2 + (y1-y2)^2
      """
-     d = 0.0   #<-- placeholder, can remove once defined.
+     d = (x1 - x2)**2 + (y1 - y2)**2
 
      ###################################
      ### FILL IN YOUR CODE HERE      ###
