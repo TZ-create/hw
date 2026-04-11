@@ -23,34 +23,35 @@ def computeFare(zone, ticketType):
      If the zone is greater than 8, return a negative number (since your calculator does not handle inputs that high).
      """
      
+      
      fare = 0
-     if zone == 1:
-                if ticketType == "peak":
-                    fare = 8.75
-                else:
-                    fare = 6.25
-            
-        elif zone == 2 or zone == 3:
-                if ticketType == "peak":
-                    fare = 10.25
-                else:
-                    fare = 7.50
-            
-        elif zone == 4:
-                if ticketType == "peak":
-                    fare = 12.00
-                else:
-                    fare = 8.75
-            
-        elif zone >= 5 and zone <= 7:
-                if ticketType == "peak":
-                    fare = 13.50
-                else:
-                    fare = 9.75
-            
-        else:
-                fare = -1
      
+     if zone == 1:
+          if ticketType == "peak":
+               fare = 8.75
+          else:
+               fare = 6.25
+            
+     elif zone == 2 or zone == 3:
+          if ticketType == "peak":
+               fare = 10.25
+          else:
+               fare = 7.50
+            
+     elif zone == 4:
+          if ticketType == "peak":
+               fare = 12.00
+          else:
+               fare = 8.75
+            
+     elif zone >= 5 and zone <= 7:
+          if ticketType == "peak":
+               fare = 13.50
+          else:
+               fare = 9.75
+            
+     else:
+          fare = -1
      ###################################
      ### FILL IN YOUR CODE HERE      ###
      ### Other than your name above, ###
